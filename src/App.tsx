@@ -36,6 +36,14 @@ type NewsItem = { date: string; text: React.ReactNode; emoji?: string };
 
 const news: NewsItem[] = [
   {
+    date: 'Nov 2026',
+    text: (
+      <>
+        I joined <a href="https://synaptiq.io/">Synaptiq.io</a> as a Research Engineer.
+      </>
+    ),
+  },
+  {
     date: 'Oct 2026',
     emoji: '🎉',
     text: (
@@ -437,7 +445,8 @@ const App = () => {
           <div className="bio-text">
             <h1>Vincenzo Marcianò</h1>
             <p>
-              I'm an Applied Scientist II Intern at <a href="https://www.amazon.science/tag/alexa">Amazon Alexa AI</a>{' '}
+              I started as a Research Engineer at <a href="https://synaptiq.io/">Synaptiq.io</a> in November 2026. I'm an
+              Applied Scientist II Intern at <a href="https://www.amazon.science/tag/alexa">Amazon Alexa AI</a>{' '}
               in Turin, working on agentic LLM routing under non-stationarity and adversarial shift. I obtained my PhD
               in Artificial Intelligence and Computer Science in September 2026 from Sorbonne Université and{' '}
               <a href="https://www.eurecom.fr/">EURECOM</a>, supervised by{' '}
